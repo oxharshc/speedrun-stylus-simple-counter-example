@@ -1,0 +1,8 @@
+{
+  "network": "nitro-dev",
+  "cache_manager_address": "0xdB3F4Ecb0298238a19eC5AFD087C6d9dF8041919",
+  "contract_address": "0x47cec0749bd110bc11f9577a70061202b1b6c034",
+  "transaction_hash": "0x8849e96cbacbc1bcf48f521b7c7923c17b108409fa73cf6467225c5eb80e20b7",
+  "rpc_url": "http://127.0.0.1:8547",
+  "deployment_time": "2026-01-28T16:34:15Z"
+}
